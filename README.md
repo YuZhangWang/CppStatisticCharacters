@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/16StatisticCharacters` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStatisticCharacters`](https://github.com/YuZhangWang/CppStatisticCharacters) |
-| 配套博客 | [Statistic Characters](https://yuzhang.wang/project-cpp-statistic-characters/) |
+| 配套博客 | [Statistic Characters](https://yuzhang.wang/239-cpp-statistic-characters/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Sum(char A[])
 
 ## 相关文章
 
-- 博客文章：[Statistic Characters](https://yuzhang.wang/project-cpp-statistic-characters/)
+- 博客文章：[Statistic Characters](https://yuzhang.wang/239-cpp-statistic-characters/)
 - GitHub 仓库：[CppStatisticCharacters](https://github.com/YuZhangWang/CppStatisticCharacters)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
